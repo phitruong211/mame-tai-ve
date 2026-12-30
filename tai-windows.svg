@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="Tải cho Windows, Windows 64-bit, file .exe">
+  <rect width="260" height="64" rx="14" fill="#8f2a3d"/>
+  <path d="M32 20v17m-7.5-7 7.5 7.5 7.5-7.5M23 44h18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#fff" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><text x="58" y="29" font-size="17" font-weight="700">Tải cho Windows</text><text x="58" y="48" font-size="13">Windows 64-bit, file .exe</text></g>
+</svg>
